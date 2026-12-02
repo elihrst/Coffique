@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="bg" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffique Кошер — Уютно кафене в кв. Манастирски ливади, София</title>
+    <meta name="description" content="Информационен сайт за Coffique Кошер в кв. Манастирски ливади, бул. „България“ 105А, 1680 София. Специалитетно кафе, лате, матча, V60, уютна атмосфера, удобно за деца и кучета.">
+
+    <!-- Google Fonts with Cyrillic Support -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF6F0',
+                        creamSoft: '#F3ECE2',
+                        caramel: '#C58B4E',
+                        caramelDark: '#9F6B34',
+                        espresso: '#2B211B',
+                        roast: '#5B483C',
+                        sage: '#6E7E6A',
+                        sageSoft: '#E8EDE6',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        warm: '0 20px 44px -18px rgba(43, 33, 27, 0.12)',
+                        card: '0 10px 26px -10px rgba(43, 33, 27, 0.07)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Strictly lock vertical scrolling and prevent horizontal overflow/shift */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            overflow-x: clip;
+            touch-action: pan-y;
+            background-color: #FAF6F0;
+            color: #2B211B;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        section, header, footer, main, div {
+            max-width: 100%;
+        }
+
+        .coffee-paper {
+            background-color: #FAF6F0;
+            background-image:
+                radial-gradient(circle at 12% 10%, rgba(197, 139, 78, 0.11), transparent 36%),
+                radial-gradient(circle at 88% 18%, rgba(110, 126, 106, 0.09), transparent 35%),
+                radial-gradient(rgba(43, 33, 27, 0.04) 1px, transparent 0);
+            background-size: 100% 100%, 100% 100%, 26px 26px;
+        }
+
+        .tab-active {
+            background-color: #2B211B !important;
+            color: #FAF6F0 !important;
+            border-color: #2B211B !important;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .float-slow {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="coffee-paper antialiased selection:bg-caramel selection:text-cream">
+
+    <!-- ===================================================================== -->
+    <!-- EVENLY STRETCHED TOP NAVIGATION BAR (100% VIEWPORT WIDTH)             -->
+    <!-- ===================================================================== -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-xl bg-cream/92 border-b border-espresso/10">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-20 py-2.5 flex items-center justify-between gap-3">
+            <!-- Left Brand Block -->
+            <a href="#top" class="flex items-center gap-3 min-w-0 group">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-creamSoft border border-caramel/35 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+                    <!-- Custom SVG Coffee Bean & Cup Emblem -->
+                    <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Coffique Кошер лого">
+                        <circle cx="32" cy="32" r="27" stroke="#C58B4E" stroke-width="1.8" stroke-dasharray="3 3"/>
+                        <path d="M18 26H43V37C43 43.6 37.6 49 31 49C24.4 49 19 43.6 19 37V26H18Z" fill="#2B211B"/>
+                        <path d="M43 29H47.5C50 29 52 31 52 33.5C52 36 50 38 47.5 38H43" stroke="#2B211B" stroke-width="2.4" stroke-linecap="round"/>
+                        <path d="M24 20C23 16.5 26 14 25 11M31 20C30 16 33 13.5 32 10.5M38 20C37 16.5 40 14 39 11" stroke="#C58B4E" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="min-w-0">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span class="font-serif text-xl sm:text-2xl lg:text-3xl font-bold text-espresso leading-none truncate">
+                            Coffique Кошер
+                        </span>
+                        <span class="hidden sm:inline-block px-2 py-0.5 rounded-full bg-sageSoft text-sage text-[10px] font-extrabold uppercase tracking-wider">
+                            4,9 ★
+                        </span>
+                    </div>
+                    <p class="text-[11px] sm:text-xs text-roast font-semibold truncate mt-0.5">
+                        кв. Манастирски ливади • бул. „България“ 105А
+                    </p>
+                </div>
+            </a>
+
+            <!-- Center Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-7 text-sm font-bold text-espresso/85 shrink-0">
+                <a href="#menu" class="hover:text-caramelDark transition-colors">Меню и напитки</a>
+                <a href="#atmosphere" class="hover:text-caramelDark transition-colors">Атмосфера и удобства</a>
+                <a href="#contacts" class="hover:text-caramelDark transition-colors">Работно време и контакти</a>
+            </nav>
+
+            <!-- Right Call & Menu Controls -->
+            <div class="flex items-center gap-2 sm:gap-2.5 shrink-0">
+                <div id="header-status-pill" class="hidden xl:flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-creamSoft border border-espresso/10 text-xs font-bold text-espresso">
+                    <span id="header-status-dot" class="w-2.5 h-2.5 rounded-full bg-sage"></span>
+                    <span id="header-status-text">София</span>
+                </div>
+
+                <a href="tel:+359888619677" class="px-3.5 sm:px-4 py-2.5 rounded-2xl bg-espresso text-cream hover:bg-roast transition-colors font-bold text-xs sm:text-sm flex items-center gap-1.5 whitespace-nowrap">
+                    <span>📞</span>
+                    <span>088 861 9677</span>
+                </a>
+
+                <button type="button" onclick="toggleMobileNav()" class="lg:hidden p-2.5 rounded-xl bg-creamSoft border border-espresso/15 text-espresso shrink-0" aria-label="Меню">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-nav" class="hidden lg:hidden w-full bg-creamSoft border-t border-espresso/10 px-4 py-4 space-y-2">
+            <div class="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-cream border border-espresso/10 text-xs font-bold text-espresso mb-2">
+                <span id="mobile-status-dot" class="w-2.5 h-2.5 rounded-full bg-sage"></span>
+                <span id="mobile-status-text">кв. Манастирски ливади, бул. „България“ 105А</span>
+            </div>
+            <a href="#menu" onclick="toggleMobileNav()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-espresso hover:bg-cream">Меню и напитки</a>
+            <a href="#atmosphere" onclick="toggleMobileNav()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-espresso hover:bg-cream">Атмосфера и удобства</a>
+            <a href="#contacts" onclick="toggleMobileNav()" class="block px-3.5 py-2.5 rounded-xl text-sm font-bold text-espresso hover:bg-cream">Работно време и контакти</a>
+        </div>
+    </header>
+
+    <main id="top" class="w-full">
+        <!-- ================================================================= -->
+        <!-- HERO SECTION                                                      -->
+        <!-- ================================================================= -->
+        <section class="w-full py-12 sm:py-16 lg:py-22">
+            <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                    <!-- Left 7 Cols -->
+                    <div class="lg:col-span-7 min-w-0 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2 px-4 py-2 rounded-full bg-creamSoft border border-caramel/35 text-xs font-bold text-espresso">
+                            <span class="px-2.5 py-0.5 rounded-full bg-caramel text-cream font-extrabold">4,9 ★</span>
+                            <span>80 отзива</span>
+                            <span class="text-espresso/30">•</span>
+                            <span>Кафене • 5–10 €</span>
+                            <span class="text-espresso/30">•</span>
+                            <span id="hero-live-status" class="text-sage font-extrabold">Проверка на час...</span>
+                        </div>
+
+                        <h1 class="font-serif text-4xl sm:text-6xl lg:text-[62px] font-bold text-espresso leading-[1.05]">
+                            Уютно кафене с <span class="italic text-caramelDark">непринудена атмосфера</span> в Манастирски ливади
+                        </h1>
+
+                        <p class="text-base sm:text-lg text-roast max-w-2xl mx-auto lg:mx-0 leading-relaxed font-medium">
+                            <strong>Coffique Кошер</strong> на <strong>бул. „България“ 105А, 1680 София</strong> е модерно и топло място за сутрешно кафе, кроасан или бавна следобедна среща. В тренда, с непринудена обстановка, подходящо за деца и с възможност да дойдете с куче.
+                        </p>
+
+                        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5 text-xs font-bold text-espresso">
+                            <span class="px-3.5 py-2 rounded-xl bg-creamSoft border border-espresso/10">☕ Хубаво кафе &amp; V60</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-creamSoft border border-espresso/10">🥐 На място и за вкъщи</span>
+                            <span class="px-3.5 py-2 rounded-xl bg-creamSoft border border-espresso/10">🐾 С кучета вътре и навън</span>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                            <a href="tel:+359888619677" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-caramel text-cream font-extrabold text-sm sm:text-base hover:bg-caramelDark transition-colors shadow-warm text-center">
+                                📞 Обадете се: 088 861 9677
+                            </a>
+                            <a href="#menu" class="w-full sm:w-auto px-7 py-4 rounded-2xl bg-creamSoft text-espresso border border-espresso/15 font-bold text-sm sm:text-base hover:bg-white transition-colors text-center">
+                                Виж менюто и напитките
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right 5 Cols: Rich SVG Illustration of Morning Table, Croissant & Pour-Over -->
+                    <div class="lg:col-span-5 min-w-0">
+                        <div class="rounded-[2.25rem] bg-creamSoft border border-caramel/30 p-6 sm:p-7 shadow-warm">
+                            <div class="flex items-center justify-between text-xs font-bold mb-3">
+                                <span class="px-3 py-1 rounded-full bg-cream text-espresso border border-espresso/10">бул. „България“ 105А</span>
+                                <span class="text-caramelDark font-extrabold">5–10 € ориентир</span>
+                            </div>
+
+                            <div class="rounded-3xl bg-cream border border-espresso/10 p-3 my-2 float-slow">
+                                <svg viewBox="0 0 360 250" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Илюстрация на кафе, кроасан и пуроувър V60 в Coffique Кошер">
+                                    <rect width="360" height="250" rx="18" fill="#FAF6F0"/>
+                                    <!-- Warm Wooden Table Surface -->
+                                    <rect x="18" y="34" width="324" height="196" rx="22" fill="#EFE4D4" stroke="#2B211B" stroke-width="1.6"/>
+
+                                    <!-- Ceramic Latte Mug on Saucer -->
+                                    <g transform="translate(56, 56)">
+                                        <ellipse cx="44" cy="48" rx="34" ry="26" fill="#FAF6F0" stroke="#2B211B" stroke-width="1.6"/>
+                                        <ellipse cx="44" cy="44" rx="25" ry="19" fill="#C58B4E" stroke="#2B211B" stroke-width="1.6"/>
+                                        <!-- Latte Heart Art -->
+                                        <path d="M44 51C37 46 35 40 39 37C41.5 35.5 43.5 37 44 38.5C44.5 37 46.5 35.5 49 37C53 40 51 46 44 51Z" fill="#FAF6F0"/>
+                                        <path d="M68 38C74 38 77 41 77 45C77 49 74 52 68 52" stroke="#2B211B" stroke-width="2.2" stroke-linecap="round"/>
+                                    </g>
+
+                                    <!-- Pour-Over V60 Glass Carafe & Dripper -->
+                                    <g transform="translate(210, 48)">
+                                        <path d="M26 24H82L64 56H44L26 24Z" fill="#FFFFFF" fill-opacity="0.85" stroke="#2B211B" stroke-width="1.7" stroke-linejoin="round"/>
+                                        <path d="M34 56H74L80 96C80.5 100 77.5 103 73.5 103H34.5C30.5 103 27.5 100 28 96L34 56Z" fill="#C58B4E" fill-opacity="0.35" stroke="#2B211B" stroke-width="1.7"/>
+                                        <path d="M54 8V22M47 12L54 21L61 12" stroke="#9F6B34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+
+                                    <!-- Flaky Croissant on Plate -->
+                                    <g transform="translate(64, 134)">
+                                        <ellipse cx="62" cy="44" rx="52" ry="30" fill="#FAF6F0" stroke="#2B211B" stroke-width="1.6"/>
+                                        <path d="M24 44C24 33 36 28 48 31C54 27 70 27 76 31C88 28 100 33 100 44C100 53 86 56 75 53C68 56 56 56 49 53C38 56 24 53 24 44Z" fill="#C58B4E" stroke="#2B211B" stroke-width="1.7"/>
+                                        <path d="M48 31C46 38 46 46 49 53M76 31C78 38 78 46 75 53" stroke="#2B211B" stroke-width="1.5"/>
+                                    </g>
+
+                                    <!-- Glass of Water & Dessert Bowl -->
+                                    <g transform="translate(206, 146)">
+                                        <ellipse cx="52" cy="36" rx="42" ry="28" fill="#FAF6F0" stroke="#2B211B" stroke-width="1.6"/>
+                                        <ellipse cx="52" cy="34" rx="31" ry="19" fill="#5B483C"/>
+                                        <ellipse cx="52" cy="31" rx="22" ry="11" fill="#9F6B34" fill-opacity="0.6"/>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <div class="pt-3 border-t border-espresso/10 flex items-center justify-between text-xs">
+                                <span class="font-bold text-espresso">Кафе, кроасан и спокоен ритъм</span>
+                                <span class="font-extrabold text-sage">На място &amp; за вкъщи</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- MENU OVERVIEW SECTION ("МЕНЮ И НАПИТКИ") — PURELY INFORMATIONAL  -->
+        <!-- ================================================================= -->
+        <section id="menu" class="w-full py-16 sm:py-22 bg-creamSoft/80 border-y border-espresso/10">
+            <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10 space-y-3">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-caramel/20 text-caramelDark text-xs font-extrabold uppercase tracking-widest">
+                        Меню и напитки
+                    </span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso">
+                        Напитки от дъската и сутрешен уют
+                    </h2>
+                    <p class="text-sm sm:text-base text-roast leading-relaxed">
+                        Информативен преглед на напитките и цените в евро според менюто в заведението, допълнен с кроасани, домашни сладкиши и топло посрещане.
+                    </p>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div class="flex flex-wrap items-center justify-center gap-2.5 mb-10">
+                    <button type="button" onclick="filterMenu('all')" id="menu-tab-all" class="menu-tab tab-active px-4 sm:px-5 py-2.5 rounded-2xl bg-cream text-espresso border border-espresso/15 text-xs sm:text-sm font-bold transition-colors">
+                        Всички
+                    </button>
+                    <button type="button" onclick="filterMenu('classic')" id="menu-tab-classic" class="menu-tab px-4 sm:px-5 py-2.5 rounded-2xl bg-cream text-espresso border border-espresso/15 text-xs sm:text-sm font-bold transition-colors">
+                        Класическо кафе
+                    </button>
+                    <button type="button" onclick="filterMenu('latte-matcha')" id="menu-tab-latte-matcha" class="menu-tab px-4 sm:px-5 py-2.5 rounded-2xl bg-cream text-espresso border border-espresso/15 text-xs sm:text-sm font-bold transition-colors">
+                        Лате и матча
+                    </button>
+                    <button type="button" onclick="filterMenu('special')" id="menu-tab-special" class="menu-tab px-4 sm:px-5 py-2.5 rounded-2xl bg-cream text-espresso border border-espresso/15 text-xs sm:text-sm font-bold transition-colors">
+                        Специални и освежаващи
+                    </button>
+                </div>
+
+                <!-- Drinks Grid (Strictly Informational, No Cart / Buy Buttons) -->
+                <div id="drinks-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+                    <!-- Populated by JavaScript -->
+                </div>
+
+                <!-- Croissant, Pastry & Coffee Atmosphere Note -->
+                <div class="rounded-[2rem] bg-cream border border-espresso/15 p-6 sm:p-8 shadow-card flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                    <div class="space-y-1.5 max-w-3xl">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-caramelDark">
+                            Кроасани, десерти и кафе атмосфера
+                        </span>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-espresso">
+                            Допълнение към сутрешното и следобедното кафе
+                        </h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Освен напитките на кафе-дъската, гостите споделят впечатления за хрупкави кроасани, сладки изкушения и чаша вода към кафето — идеално за кратка пауза, среща или спокойна работа на място.
+                        </p>
+                    </div>
+                    <div class="px-4 py-3 rounded-2xl bg-creamSoft border border-espresso/10 text-xs font-bold text-espresso shrink-0">
+                        Ориентир: 5–10 €
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================================================= -->
+        <!-- ATMOSPHERE, SERVICES & COMFORT ("АТМОСФЕРА И УДОБСТВА")           -->
+        <!-- ================================================================= -->
+        <section id="atmosphere" class="w-full py-16 sm:py-22">
+            <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12 space-y-3">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-sageSoft text-sage text-xs font-extrabold uppercase tracking-widest">
+                        Атмосфера и удобства
+                    </span>
+                    <h2 class="font-serif text-4xl sm:text-5xl font-bold text-espresso">
+                        Уютно, модерно и отворено за всеки ден
+                    </h2>
+                    <p class="text-sm sm:text-base text-roast leading-relaxed">
+                        Всички ключови детайли за посещение в Coffique Кошер на бул. „България“ 105А — на място, за вкъщи, с деца и с домашни любимци.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- 1. Dine-in & Takeaway -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-cream text-espresso text-xs font-extrabold border border-espresso/10">
+                            Услуги
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">Хранене на място и за вкъщи</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Насладете се на напитката си в уютния салон или я вземете за вкъщи по път за работа или разходка.
+                        </p>
+                    </article>
+
+                    <!-- 2. Glovo Availability -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-caramel/20 text-caramelDark text-xs font-extrabold">
+                            Доставка чрез платформа
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">Налично и в glovoapp.com</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Профилът на заведението посочва наличност за поръчка през <strong>glovoapp.com</strong>, когато предпочитате доставка до адрес.
+                        </p>
+                    </article>
+
+                    <!-- 3. Contactless Payment & Cards -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-cream text-espresso text-xs font-extrabold border border-espresso/10">
+                            Плащане
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">Безконтактно плащане (NFC) и карти</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Удобно безконтактно плащане (NFC), както и разплащания с дебитни и кредитни карти.
+                        </p>
+                    </article>
+
+                    <!-- 4. Trend & Laid-back Atmosphere -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-sageSoft text-sage text-xs font-extrabold">
+                            Атмосфера
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">В тренда и непринудена обстановка</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Спокойна, естествена среда с дървени акценти и топло осветление, предразполагаща към отмора и приятни разговори.
+                        </p>
+                    </article>
+
+                    <!-- 5. Family & Kids Friendly -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-cream text-espresso text-xs font-extrabold border border-espresso/10">
+                            Семейства и деца
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">Подходящо за деца</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Приветлива обстановка за родители с деца, подходяща за спокойна сутрешна или следобедна спирка.
+                        </p>
+                    </article>
+
+                    <!-- 6. Dog Friendly Inside & Outside -->
+                    <article class="rounded-[2rem] bg-creamSoft border border-espresso/10 p-7 shadow-card space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-sageSoft text-sage text-xs font-extrabold">
+                            Домашни любимци
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">Допускат се кучета вътре и навън</h3>
+                        <p class="text-xs sm:text-sm text-roast leading-relaxed">
+                            Добре дошли сте с куче както вътре в заведението, така и на открито пред кафенето.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- SCHEDULE, LOCATION & CONTACT ("РАБОТНО ВРЕМЕ И КОНТАКТИ")           -->
+    <!-- ===================================================================== -->
+    <footer id="contacts" class="w-full bg-espresso text-cream pt-16 pb-12 border-t border-espresso/15">
+        <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-2.5">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-caramel/20 text-caramel text-xs font-extrabold uppercase tracking-widest">
+                    Работно време и контакти
+                </span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-bold text-cream">
+                    Къде се намира Coffique Кошер
+                </h2>
+                <p class="text-sm sm:text-base text-cream/80">
+                    кв. Манастирски ливади, бул. „България“ 105А, 1680 София • Директен телефон за връзка: 088 861 9677.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-stretch">
+                <!-- Contact & Phone Card (4 cols) -->
+                <div class="lg:col-span-4 min-w-0 rounded-[2rem] bg-cream/5 border border-cream/15 p-7 flex flex-col justify-between space-y-6">
+                    <div class="space-y-3">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-caramel">Телефон за връзка</span>
+                        <h3 class="font-serif text-3xl font-bold text-cream">Свържете се с нас</h3>
+                        <p class="text-xs sm:text-sm text-cream/80 leading-relaxed">
+                            Обадете се директно на телефона на заведението или копирайте номера с едно кликване.
+                        </p>
+                    </div>
+
+                    <div class="p-5 rounded-2xl bg-cream/5 border border-cream/15 space-y-4">
+                        <a href="tel:+359888619677" class="block font-serif text-3xl sm:text-4xl font-bold text-caramel hover:text-cream transition-colors">
+                            088 861 9677
+                        </a>
+
+                        <div class="flex flex-col sm:flex-row gap-2.5">
+                            <a href="tel:+359888619677" class="flex-1 py-3 px-4 rounded-xl bg-caramel text-cream font-extrabold text-xs sm:text-sm text-center hover:bg-caramelDark transition-colors">
+                                📞 Обади се
+                            </a>
+                            <button type="button" onclick="copyContactPhone()" class="py-3 px-4 rounded-xl bg-cream/10 border border-cream/20 text-cream font-bold text-xs sm:text-sm hover:bg-cream/20 transition-colors">
+                                Копирай
+                            </button>
+                        </div>
+                        <p id="phone-copied-note" class="hidden text-xs font-bold text-caramel">
+                            ✓ Номерът 088 861 9677 е копиран.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Exact Weekly Schedule Card (4 cols) -->
+                <div class="lg:col-span-4 min-w-0 rounded-[2rem] bg-cream text-espresso p-7 shadow-warm flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-4">
+                            <h3 class="font-serif text-2xl font-bold text-espresso">Работно време</h3>
+                            <span id="schedule-live-badge" class="px-3 py-1 rounded-full bg-sageSoft text-sage text-[11px] font-extrabold">
+                                София
+                            </span>
+                        </div>
+                        <ul id="weekly-hours-list" class="space-y-2 text-xs sm:text-sm">
+                            <li data-day="1" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Понеделник</span><span class="font-bold">08:00–19:00</span></li>
+                            <li data-day="2" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Вторник</span><span class="font-bold">08:00–19:00</span></li>
+                            <li data-day="3" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Сряда</span><span class="font-bold">08:00–19:00</span></li>
+                            <li data-day="4" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Четвъртък</span><span class="font-bold">08:00–19:00</span></li>
+                            <li data-day="5" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Петък</span><span class="font-bold">08:00–19:00</span></li>
+                            <li data-day="6" class="flex justify-between py-1.5 border-b border-espresso/10"><span>Събота</span><span class="font-bold text-caramelDark">09:00–19:00</span></li>
+                            <li data-day="0" class="flex justify-between py-1.5"><span>Неделя</span><span class="font-bold text-caramelDark">09:00–19:00</span></li>
+                        </ul>
+                    </div>
+                    <p class="text-[11px] text-roast pt-4 border-t border-espresso/10 mt-4">
+                        Пон–Пет: 08:00–19:00 • Съб–Нед: 09:00–19:00
+                    </p>
+                </div>
+
+                <!-- Address & Directions Map Card (4 cols) -->
+                <div class="lg:col-span-4 min-w-0 rounded-[2rem] bg-cream text-espresso p-7 shadow-warm flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="text-[11px] font-extrabold uppercase tracking-wider text-sage">Адрес и упътване</span>
+                        <h3 class="font-serif text-2xl font-bold text-espresso mt-1">
+                            кв. Манастирски ливади
+                        </h3>
+                        <p class="text-xs sm:text-sm font-bold text-roast mt-1">
+                            бул. „България“ 105А, 1680 София
+                        </p>
+                    </div>
+
+                    <!-- Clean Vector Directions Map -->
+                    <div class="rounded-2xl overflow-hidden border border-espresso/15 bg-creamSoft h-44">
+                        <svg viewBox="0 0 360 180" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Карта за кв. Манастирски ливади, бул. България 105А, София">
+                            <rect width="360" height="180" fill="#F3ECE2"/>
+                            <rect x="16" y="14" width="126" height="60" rx="10" fill="#E6DAC9"/>
+                            <rect x="166" y="14" width="178" height="60" rx="10" fill="#E6DAC9"/>
+                            <rect x="16" y="98" width="126" height="68" rx="10" fill="#E6DAC9"/>
+                            <rect x="166" y="98" width="178" height="68" rx="10" fill="#E3EADF"/>
+
+                            <!-- Boulevard & Cross Street -->
+                            <path d="M0 86H360" stroke="#FAF6F0" stroke-width="15"/>
+                            <path d="M154 0V180" stroke="#FAF6F0" stroke-width="12"/>
+
+                            <text x="80" y="89" fill="#5B483C" font-size="8.5" font-weight="700" text-anchor="middle">бул. „България“ 105А</text>
+                            <text x="154" y="42" fill="#5B483C" font-size="7.5" font-weight="700" text-anchor="middle" transform="rotate(-90 154 42)">Манастирски ливади</text>
+
+                            <!-- Location Pin -->
+                            <circle cx="154" cy="86" r="21" fill="#C58B4E" fill-opacity="0.25"/>
+                            <circle cx="154" cy="86" r="8" fill="#C58B4E" stroke="#2B211B" stroke-width="2.2"/>
+
+                            <rect x="170" y="64" width="166" height="42" rx="11" fill="#2B211B"/>
+                            <text x="253" y="81" fill="#FAF6F0" font-size="9.5" font-weight="800" text-anchor="middle">Coffique Кошер</text>
+                            <text x="253" y="95" fill="#C58B4E" font-size="7.8" font-weight="700" text-anchor="middle">бул. „България“ 105А, 1680 София</text>
+                        </svg>
+                    </div>
+
+                    <a href="https://maps.google.com/?q=кв.+Манастирски+ливади,+бул.+България+105А,+1680+София" target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-5 rounded-xl bg-creamSoft text-espresso border border-espresso/15 font-bold text-xs sm:text-sm text-center hover:bg-espresso hover:text-cream transition-colors">
+                        Упътване в Google Карти ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-12 pt-6 border-t border-cream/15 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-cream/70">
+                <p><strong>Coffique Кошер</strong> • Кафене в София (4,9 ★ • 80 отзива)</p>
+                <p>кв. Манастирски ливади, бул. „България“ 105А, 1680 София • Тел: 088 861 9677</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT: MENU FILTERING, LIVE SOFIA HOURS & PHONE COPY            -->
+    <!-- ===================================================================== -->
+    <script>
+        const DRINKS_MENU = [
+            { name: 'Cafe Latte (Small / Large)', price: '3,40 € / 3,90 €', category: 'latte-matcha', note: 'Мек млечен лате специалитет в малък или голям размер.' },
+            { name: 'Cappuccino', price: '3,20 €', category: 'classic', note: 'Класическо капучино с кадифена млечна пяна.' },
+            { name: 'Espresso (Single / Double)', price: '2,00 € / 3,00 €', category: 'classic', note: 'Единично или двойно еспресо от меню-дъската.' },
+            { name: 'Cortado', price: '2,60 €', category: 'classic', note: 'Балансирано съотношение между еспресо и топло мляко.' },
+            { name: 'Flat White', price: '3,40 €', category: 'classic', note: 'Интензивен кафе вкус с фина микропяна.' },
+            { name: 'Americano', price: '3,00 €', category: 'classic', note: 'Чисто еспресо, разредено с гореща вода.' },
+            { name: 'Mocha Latte', price: '4,10 €', category: 'latte-matcha', note: 'Съчетание от кафе, мляко и шоколадови нотки.' },
+            { name: 'Matcha Latte', price: '4,00 €', category: 'latte-matcha', note: 'Кремообразно матча лате с деликатен зелен вкус.' },
+            { name: 'Tea', price: '2,60 €', category: 'special', note: 'Ароматен чай за топла или освежаваща пауза.' },
+            { name: 'Chocolate (Hot / Cold)', price: '3,00 €', category: 'special', note: 'Горещ или студен шоколад според сезона и настроението.' },
+            { name: 'Pour Over / V60', price: '4,60 €', category: 'classic', note: 'Ръчно приготвен филтър пуроувър за по-изразен аромат.' },
+            { name: 'Chai Latte', price: '3,60 €', category: 'latte-matcha', note: 'Подправено чай лате с топли ароматни нотки.' },
+            { name: 'Espresso Tonic', price: '4,00 €', category: 'special', note: 'Освежаваща комбинация от еспресо и тоник.' },
+            { name: 'Matcha Tonic', price: '4,10 €', category: 'special', note: 'Свеж контраст между матча и тоник.' }
+        ];
+
+        const CATEGORY_LABELS = {
+            'classic': 'Класическо кафе',
+            'latte-matcha': 'Лате и матча',
+            'special': 'Специални и освежаващи'
+        };
+
+        function filterMenu(category) {
+            document.querySelectorAll('.menu-tab').forEach(btn => btn.classList.remove('tab-active'));
+            document.getElementById('menu-tab-' + category).classList.add('tab-active');
+
+            const items = category === 'all'
+                ? DRINKS_MENU
+                : DRINKS_MENU.filter(item => item.category === category);
+
+            const grid = document.getElementById('drinks-grid');
+            grid.innerHTML = items.map(item => `
+                <article class="rounded-3xl bg-cream border border-espresso/15 p-6 shadow-card flex flex-col justify-between space-y-3">
+                    <div>
+                        <div class="flex items-start justify-between gap-3 mb-2">
+                            <span class="px-3 py-1 rounded-full bg-creamSoft border border-espresso/10 text-[11px] font-bold text-roast">
+                                ${CATEGORY_LABELS[item.category]}
+                            </span>
+                            <span class="font-serif text-2xl font-bold text-caramelDark whitespace-nowrap">
+                                ${item.price}
+                            </span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-espresso">${item.name}</h3>
+                    </div>
+                    <p class="text-xs sm:text-sm text-roast leading-relaxed">${item.note}</p>
+                </article>
+            `).join('');
+        }
+
+        function updateSofiaOpenStatus() {
+            const now = new Date();
+            const sofiaNow = new Date(now.toLocaleString('en-US', { timeZone: 'Europe/Sofia' }));
+            const day = sofiaNow.getDay(); // 0=Sun..6=Sat
+            const hour = sofiaNow.getHours();
+
+            const openHour = (day === 0 || day === 6) ? 9 : 8;
+            const closeHour = 19;
+            const isOpen = hour >= openHour && hour < closeHour;
+
+            const statusLabel = isOpen
+                ? `Отворено • Затваря в ${closeHour}:00`
+                : `Затворено • Отваря в ${String(openHour).padStart(2, '0')}:00`;
+
+            const dotClass = isOpen
+                ? 'w-2.5 h-2.5 rounded-full bg-emerald-600'
+                : 'w-2.5 h-2.5 rounded-full bg-caramel';
+
+            const headerDot = document.getElementById('header-status-dot');
+            const headerText = document.getElementById('header-status-text');
+            const mobileDot = document.getElementById('mobile-status-dot');
+            const mobileText = document.getElementById('mobile-status-text');
+            const heroStatus = document.getElementById('hero-live-status');
+            const scheduleBadge = document.getElementById('schedule-live-badge');
+
+            if (headerDot) headerDot.className = dotClass;
+            if (headerText) headerText.textContent = statusLabel;
+            if (mobileDot) mobileDot.className = dotClass;
+            if (mobileText) mobileText.textContent = `${statusLabel} • бул. „България“ 105А`;
+            if (heroStatus) heroStatus.textContent = statusLabel;
+            if (scheduleBadge) scheduleBadge.textContent = isOpen ? 'Отворено сега' : 'Затворено сега';
+
+            const activeRow = document.querySelector(`#weekly-hours-list li[data-day="${day}"]`);
+            if (activeRow) {
+                activeRow.classList.add('text-caramelDark', 'font-extrabold');
+            }
+        }
+
+        function copyContactPhone() {
+            const number = '088 861 9677';
+            const input = document.createElement('input');
+            input.value = number;
+            document.body.appendChild(input);
+            input.select();
+            document.execCommand('copy');
+            document.body.removeChild(input);
+
+            const note = document.getElementById('phone-copied-note');
+            if (note) {
+                note.classList.remove('hidden');
+                setTimeout(() => note.classList.add('hidden'), 3000);
+            }
+        }
+
+        function toggleMobileNav() {
+            document.getElementById('mobile-nav').classList.toggle('hidden');
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            filterMenu('all');
+            updateSofiaOpenStatus();
+        });
+    </script>
+</body>
+</html>
